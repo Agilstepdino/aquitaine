@@ -50,6 +50,10 @@ html::-webkit-scrollbar { display: none; }
 .preloader-word > span:first-child { letter-spacing: -0.055em; }
 .preloader-word > .italic-serif { letter-spacing: -0.03em; }
 
+.weu-route-bar { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
+.weu-keys-strip { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; margin: 1.5rem 0 2rem; font-size: .88rem; color: rgba(244,246,255,.85); }
+.weu-keys-strip strong { color: var(--gold); margin-right: .3rem; }
+.weu-card-link { display: inline-block; margin-top: .9rem; font-size: .85rem; color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
 
 body {
   background: var(--bg);
